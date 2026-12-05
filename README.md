@@ -9,7 +9,7 @@
 
 | プラグイン | 内容 |
 |---|---|
-| [`praxis`](plugins/praxis) | Spec Driven Developmentと日本語技術文書の作成・推敲を支援する共通スキル集 |
+| [`praxis`](plugins/praxis) | Spec Driven Developmentのワークフロースキル |
 
 ## 導入手順
 
@@ -33,7 +33,7 @@ codex plugin marketplace add ./path/to/praxis
 codex plugin add praxis@praxis
 ```
 
-インストール後、新しい会話で `$sdd-workflow`、`$japanese-tech-writing`、`$cognitive-rhythm-writing` を呼び出せます。スキルが表示されない場合はCodexを再起動してください。
+インストール後、新しい会話で `$sdd-workflow` を呼び出せます。スキルが表示されない場合はCodexを再起動してください。
 
 ### Claude Code
 
@@ -80,21 +80,3 @@ Claude Codeでは次のように呼び出します。
 ```
 
 要件定義から基本設計・詳細設計までユーザーと共同でブレインストーミングを行い、`.praxis/agent-tasks/<ブランチ名>/<TOPIC>/spec.md` に設計書、`plan.md` に実装計画を作成します。実装自体は完了条件を組み立てて `/goal` に委ねます。
-
-### cognitive-rhythm-writing
-
-説明的な文章に緩急を設計するための規範です。緩急を装飾ではなく、観察→逡巡→断定→再観察という認知モードの切替として扱い、常に「続きを読む理由」(未回収の緊張) を保つように文章を組み立てます。読み物として読ませたい章・記事・解説文を生成するとき、または「密度はあるが平坦でおもしろくない」文章を診断・修正するときに使用します。
-
-Codexでは次のように呼び出します。
-
-```text
-$cognitive-rhythm-writing 以下の解説記事のドラフトに緩急をつけて推敲してください
-```
-
-Claude Codeでは次のように呼び出します。
-
-```text
-/praxis:cognitive-rhythm-writing 以下の解説記事のドラフトに緩急をつけて推敲してください
-```
-
-生成済みのドラフトや新規に書きたい説明文を渡すと、文の拍・段落の密度・冒頭や節の入り方などの観点で文章を点検・修正します。

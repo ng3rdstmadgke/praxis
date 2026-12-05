@@ -7,7 +7,7 @@
     {
       "name": "praxis",
       "source": "./plugins/praxis",
-      "description": "開発・運用におけるエージェントの普遍的な行動規範集(ワークフロー、ドキュメント執筆、UIモックアップ、ヘッドレスブラウザ操作)"
+      "description": "Spec Driven Developmentのワークフロースキル(設計・実装計画・実装・確認修正・ADR記録・教訓抽出)"
     }
   ]
 }

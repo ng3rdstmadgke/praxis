@@ -1,3 +1,4 @@
 tmp/
 .praxis/agent-tasks/
 .claude/*.local.*
+.worktree/

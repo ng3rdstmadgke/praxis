@@ -21,12 +21,6 @@
 codex plugin marketplace add ng3rdstmadgke/praxis
 ```
 
-ローカルにcloneしたリポジトリを直接指定する場合はパスを渡します。
-
-```bash
-codex plugin marketplace add ./path/to/praxis
-```
-
 続けてプラグインをインストールします。
 
 ```bash
@@ -39,20 +33,14 @@ codex plugin add praxis@praxis
 
 Claude Code上でMarketplaceを登録します。
 
-```
-/plugin marketplace add ng3rdstmadgke/praxis
-```
-
-ローカルにcloneしたリポジトリを直接指定する場合はパスを渡します。
-
-```
-/plugin marketplace add ./path/to/praxis
+```bash
+claude plugin marketplace add ng3rdstmadgke/praxis [--scope <user|project|local>]
 ```
 
 続けてプラグインをインストールします。
 
-```
-/plugin install praxis@praxis
+```bash
+claude plugin install praxis@praxis [--scope <user|project|local>]
 ```
 
 インストール時にスコープ(ユーザー/プロジェクト/ローカル)を選択できます。
